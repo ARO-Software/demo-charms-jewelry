@@ -1,0 +1,26 @@
+{
+  "id": "J12",
+  "name": "Charms Jewelry",
+  "slug": "charms-jewelry",
+  "arabic_name": "",
+  "established": "",
+  "phone": "+962790077709",
+  "whatsapp": "962790077709",
+  "category": "jewelry store",
+  "address": "Swefieh, near Istiqlal Library, Amman",
+  "scout_notes": "No own site (Pandora/Damas/etc are different brands); verify following size",
+  "facebook_url": "https://facebook.com/Charms-jewelry",
+  "instagram_url": "",
+  "maps_url": "https://www.google.com/maps/place/Charms+Jewelry/@31.9566784,35.8664423,17z/data=!4m2!3m1!1s0x151ca1c91bc3fd93:0x3beacecac4edaa90",
+  "lat": "31.9566784",
+  "lng": "35.8664423",
+  "map_embed": "https://maps.google.com/maps?q=31.9566784,35.8664423&z=17&hl=ar&output=embed",
+  "photos": [
+    "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEMGgXv47DatoBke2KbHQ_aJYyguI3h9diDWQczD2pfp1DY8wLdMN81V73pwj_8oVD7RSj59nrE1jLwC8BEn90S3xo4yzVEbZ01cNtVzS9_uMaoS-FkJumIju8XZiR1kNFmP_JKIA=w1280-h960-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/APNQkAE77F3vA1gV2yyHiaAhFUUMyQQOpOGczedEwFZHeXJsqprZIswz0HJcPUR43pYidnoKJ0l54M-1XT9EGPubLYu546jLl_Gb1qOrQ0stVZLOp7hOiKx-5oRtouAKxyl7A6RNI72dtVw6eq-y=w1280-h960-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFb6OL42ytq-DRXqVoFYGp8M5iVeltHf95aP02zCs1Z4JbAus5e4oNkPB8B0Ry9iUdEiT-PuSHrgVWOWEgq80c_2h_9kR8DtO_n-NqJ6LeKlcZOQrnkG4HfD-s3HpqbIdYCOKIi_d9wB9fs=w1280-h960-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/APNQkAG52mtUF3kUHWhkTMroA1nLC1oE97knkrVL4U5qH8v4hYpI9ZNnuSZCczZnUibZoub7hWeXL6j1_dRPPwF1ZpNq6bDLhz7y2iacHY8CvhQC4VZTLT4mvq8PebeGBCrcSRZ06FEB-j4EN6b3=w1280-h960-k-no"
+  ],
+  "repo": "demo-charms-jewelry",
+  "demo_url": "https://aro-software.github.io/demo-charms-jewelry/"
+}
